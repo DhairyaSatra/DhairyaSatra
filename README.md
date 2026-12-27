@@ -4,7 +4,7 @@ AI engineer working on LLM agents and evaluation. MS in Data Science at the Univ
 
 **Projects**
 
-- **CascadeGuard** (UMD NLP course project): sends easy questions to a small LLM and hard ones to a large one, with a statistical guarantee on accuracy. 75% fewer large-model calls on TriviaQA at a 1.2-point accuracy cost.
+- **[CascadeGuard](https://github.com/DhairyaSatra/CascadeGuard)** (UMD NLP course project): sends easy questions to a small LLM and hard ones to a large one, with a statistical guarantee on accuracy. 75% fewer large-model calls on TriviaQA at a 1.2-point accuracy cost.
 - **[RetainIQ](https://github.com/DhairyaSatra/RETAINIQ)**: ask customer-retention questions in plain English. A LangGraph agent writes the SQL and the database enforces read-only access. Includes churn and uplift models.
 
 [Portfolio](https://dhairyasatra.com) · [LinkedIn](https://linkedin.com/in/dhairyasatra)
